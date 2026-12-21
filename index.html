@@ -30,7 +30,7 @@ p{line-height:1.45;max-width:24em}
 .pol small{position:absolute;left:0;right:0;bottom:.25em;font:600 1.05em Caveat}
 .stk{background:#fffdf8;padding:1em 1.1em;box-shadow:0 8px 20px #2f446844;position:relative;font-size:.85em;text-align:left;line-height:1.4}
 .row{display:flex;gap:.9em;align-items:center;justify-content:center;width:100%}.col{display:flex;flex-direction:column;gap:1em;flex:1.3}
-.stack{display:flex;flex-direction:column;align-items:center;flex:1}.stack .pol{width:min(100%,19cqh)}.stack .pol+.pol{margin-top:-1.2em}
+.stack{display:flex;flex-direction:column;align-items:center;flex:1}.stack .pol{width:min(100%,19cqh)}.stack .pol+.pol{margin-top:-1.2em}.stack .pol img{aspect-ratio:3/4;object-fit:cover;object-position:top}.stack .pol+.pol img{object-position:center 55%}
 /* s0 */
 #s0{justify-content:flex-start;padding-bottom:0}#s0::before,#s0::after{display:none}
 .hdr{align-self:flex-start;max-width:56%;text-align:left;margin-top:1.4em;margin-left:.8em}
@@ -69,7 +69,7 @@ p{line-height:1.45;max-width:24em}
 .mc{aspect-ratio:3/4;perspective:600px;position:relative}.mc .in{position:absolute;inset:0;transition:transform .5s;transform-style:preserve-3d}
 .mc.f .in,.mc.m .in{transform:rotateY(180deg)}.mc .fr,.mc .bk2{position:absolute;inset:0;backface-visibility:hidden;border-radius:.4em;display:grid;place-items:center;overflow:hidden;box-shadow:0 4px 12px #2f446833}
 .mc .bk2{background:linear-gradient(135deg,#f8d7e1,#fff);border:2px solid #fff;font-size:1.5em;color:#8db3dd}.mc .fr{transform:rotateY(180deg);background:#fff;border:3px solid #fff;font-size:1.8em}
-.mc .fr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.mc.m .fr{box-shadow:0 0 0 3px var(--pk2)}
+.mc .fr img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.mc.m .fr{box-shadow:0 0 0 3px var(--pk2)}
 </style></head><body>
 <canvas id="sn"></canvas><canvas id="cv"></canvas><div id="lb"><img alt=""></div><div id="toast"></div>
 
@@ -84,7 +84,7 @@ p{line-height:1.45;max-width:24em}
 
 <section class="slide p" id="s2"><span class="tag">3/6</span><span class="tr">evidence</span><button class="bk back">←</button>
  <h2>Things I've noticed</h2><span class="sc">(a very serious file)</span>
- <div class="row"><div class="col"><div class="stk" style="rotate:-2deg">That smile in the snow. <span class="hl">Weather: cold. Cuteness: warm.</span></div><div class="stk" style="rotate:2deg">A mirror photo that looks like a magazine shoot. <span class="hl">Effortless.</span></div><div class="stk" style="rotate:-1deg">You make a regular day <span class="hl">feel a little upgraded.</span> Annoying, honestly.</div></div>
+ <div class="row"><div class="col"><div class="stk" style="rotate:-2deg">May 14: you hit me up first, asking to be mutuals. <span class="hl">Best "saved" of my life.</span></div><div class="stk" style="rotate:2deg">Such a fierce avatar, then a kissing-cat sticker. <span class="hl">Who knew you were this soft?</span></div><div class="stk" style="rotate:-1deg">I said I catch feelings easily. You said "DIAM NAPA". <span class="hl">Too late, already caught.</span></div></div>
  <div class="stack"><div class="pol" data-z="img/s.jpg" style="rotate:4deg"><img src="img/s.jpg" alt="Kalingga"></div><div class="pol" data-z="img/m.jpg" style="rotate:-4deg"><img src="img/m.jpg" alt="Kalingga"></div></div></div>
  <button class="btn go">Next →</button></section>
 
@@ -150,7 +150,7 @@ $('#save').onclick=async()=>{const W=1080,H=1500,c=document.createElement('canva
  x.fillStyle='#2f4468';x.textAlign='center';x.font='30px sans-serif';x.fillText('O F F I C I A L L Y   U S',W/2,110);
  x.font='130px "Pinyon Script",cursive';x.fillStyle='#c9577a';x.fillText('Kalingga ♡',W/2,250);
  const fr=(im,px,py,w,r)=>{const h=w*im.height/im.width;x.save();x.translate(px+w/2,py+h/2);x.rotate(r);x.fillStyle='#fff';x.shadowColor='#2f446899';x.shadowBlur=30;x.fillRect(-w/2-14,-h/2-14,w+28,h+28);x.shadowBlur=0;x.drawImage(im,-w/2,-h/2,w,h);x.restore()};
- fr(a,90,340,420,-.05);fr(b,570,380,400,.05);fr(d,330,900,330,-.02);
+ fr(a,90,340,420,-.05);fr(b,600,340,340,.05);fr(d,200,930,200,-.02);
  x.fillStyle='#2f4468';x.font='32px sans-serif';x.fillText('THE BEGINNING OF SOMETHING BEAUTIFUL',W/2,1400);x.font='42px "Pinyon Script",cursive';x.fillText('A new little chapter begins.',W/2,1450);
  const l=document.createElement('a');l.download='kalingga-officially-us.png';l.href=c.toDataURL('image/png');l.click();toast('Saved ♡')}catch(e){toast('Try this on the deployed site.')}};
 /* stickers, tap sparkles, trail */
