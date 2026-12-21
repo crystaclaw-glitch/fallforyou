@@ -6,7 +6,7 @@ export default {
 
     let choice = "";
     try { ({ choice } = await request.json()); } catch {}
-    const allowed = ["Obviously, Yes!", "Fine, Let's Make It Official!"];
+    const allowed = ["Obviously, Yes!", "No"];
     if (!allowed.includes(choice)) return new Response("Bad request", { status: 400 });
 
     const token = String(env.TG_BOT_TOKEN || "").trim().replace(/^["']+|["']+$/g, "").replace(/^bot/i, "");
@@ -17,7 +17,8 @@ export default {
     const time = new Intl.DateTimeFormat("id-ID", {
       dateStyle: "full", timeStyle: "short", timeZone: "Asia/Jakarta"
     }).format(new Date());
-    const text = `💌 DIA JAWAB YES! ♡\n\nDia pencet: "${choice}"\n${time} WIB`;
+    const title = choice === "Obviously, Yes!" ? "💌 DIA JAWAB YES! ♡" : "💌 Dia jawab no.";
+    const text = `${title}\n\nDia pencet: "${choice}"\n${time} WIB`;
 
     const r = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
       method: "POST",
