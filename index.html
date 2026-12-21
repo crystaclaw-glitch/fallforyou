@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>For La Solasta</title><meta name="theme-color" content="#bcd6f0">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Pinyon+Script&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--bl:#bcd6f0;--bl2:#8db3dd;--pk:#f8d7e1;--pk2:#ec9db6;--cr:#fff8fa;--ink:#2f4468;--rose:#c9577a}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden}
+body{font-family:'Jost',sans-serif;background:radial-gradient(circle at 30% 20%,#e9f2fb,#9fbddf 85%);color:var(--ink)}
+button{font:inherit;cursor:pointer;border:0;color:inherit;background:none}
+.slide{position:absolute;left:50%;top:50%;width:100vw;height:100svh;translate:-50% -50%;container-type:size;font-size:clamp(14px,4.4cqw,24px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.9em;padding:3.4em 1.6em 3em;text-align:center;overflow-x:hidden;overflow-y:auto;scrollbar-width:none;overscroll-behavior:contain;opacity:0;visibility:hidden;scale:.97;transition:.5s,visibility 0s .5s}
+.slide::-webkit-scrollbar{display:none}.slide::before,.slide::after{content:"";flex:1 0 0}.slide>*{flex-shrink:0}.ask{display:contents}
+.slide.on{opacity:1;visibility:visible;scale:1;transition-delay:0s}
+@media(min-width:700px){.slide{height:min(94svh,900px);width:calc(min(94svh,900px)*.8);box-shadow:0 30px 80px #2f446855}}
+.b{background:radial-gradient(circle at 30% 12%,#eef6fd,var(--bl) 55%,var(--bl2))}
+.p{background:radial-gradient(circle at 72% 8%,#fff,var(--pk) 58%,#f2bdcf)}
+.tag,.tr,.ft{position:absolute;font-size:.55em;letter-spacing:.12em}
+.tag{top:1.3em;left:1.4em;border:1px solid currentColor;border-radius:99px;padding:.15em .8em}.tr{top:1.5em;right:1.5em}
+h1,h2{font-weight:300;line-height:1.05;letter-spacing:-.02em;font-size:2.5em}
+.sc{font-family:'Pinyon Script',cursive;font-weight:400;font-size:1.5em}
+p{line-height:1.45;max-width:24em}
+.hl{padding:0 .2em;color:var(--ink)}.b .hl{background:#fbcfdc}.p .hl{background:#c4dcf3}
+.btn{background:var(--ink);color:#fff;padding:.85em 1.6em;border-radius:99px;font-weight:500;box-shadow:0 8px 22px #2f446855;transition:.3s;z-index:3}
+.btn:hover{translate:0 -2px;background:var(--rose);box-shadow:0 0 0 4px #fff8,0 10px 28px #c9577a66}.btn[hidden]{display:none}
+.bk{position:absolute;bottom:.9em;left:1.2em;font-size:1.1em;opacity:.7;z-index:4}
+.rings{position:absolute;left:.7em;top:0;bottom:0;width:1.2em;background:radial-gradient(circle,#8a97ad .3em,#e6ecf5 .38em,transparent .5em) 0 0/100% 2.6em}
+.pol{background:#fff;padding:.45em .45em 1.6em;box-shadow:0 10px 26px #2f446855;cursor:pointer;position:relative}
+.pol img{display:block;width:100%}.pol::before,.stk::before{content:"";position:absolute;top:-.7em;left:50%;width:4em;height:1.3em;margin-left:-2em;background:#f8d7e1dd;rotate:-3deg}
+.pol small{position:absolute;left:0;right:0;bottom:.25em;font:600 1.05em Caveat}
+.stk{background:#fffdf8;padding:1em 1.1em;box-shadow:0 8px 20px #2f446844;position:relative;font-size:.85em;text-align:left;line-height:1.4}
+.row{display:flex;gap:.9em;align-items:center;justify-content:center;width:100%}.col{display:flex;flex-direction:column;gap:1em;flex:1.3}
+.stack{display:flex;flex-direction:column;align-items:center;flex:1}.stack .pol{width:min(100%,19cqh)}.stack .pol+.pol{margin-top:-1.2em}
+/* s0 */
+#s0{justify-content:flex-start;padding-bottom:0}#s0::before,#s0::after{display:none}
+.hdr{align-self:flex-start;max-width:56%;text-align:left;margin-top:1.4em;margin-left:.8em}
+.nm{font-size:2.4em;border-left:2px solid var(--ink);border-right:2px solid var(--ink);padding:0 .3em;background:#c4dcf3aa;display:inline-block;line-height:1.2}
+.top{position:absolute;top:3.4em;right:1em;width:36%;rotate:6deg}
+.torn{margin:auto -1.6em 0;width:calc(100% + 3.2em);background:linear-gradient(#8db3dd,#7aa3d3);clip-path:polygon(0 9%,6% 3%,12% 8%,19% 2%,26% 7%,33% 2%,41% 6%,49% 2%,57% 8%,65% 3%,73% 7%,81% 2%,89% 8%,95% 3%,100% 7%,100% 100%,0 100%);padding:3.6em 1.6em 3.2em;display:flex;flex-direction:column;align-items:center;gap:.7em;color:#fff}
+.torn p{color:#fff}.torn b{letter-spacing:.15em;font-size:1.1em}
+/* s1 */
+.opts{display:grid;gap:.6em;width:100%;max-width:17em}.opt{border:1.5px solid var(--ink);border-radius:.6em;padding:.7em;background:#fff8;font-weight:500;transition:.3s}.opt:hover{background:#fff}.opt.ok{background:var(--ink);color:#fff}.opt.no{opacity:.4}
+.clk{position:absolute;top:3.4em;right:1.2em;background:#2f4468;color:#fff;border-radius:.7em;padding:.5em .7em;font-size:1.1em;rotate:6deg;box-shadow:0 6px 14px #0004}
+.ph{font-size:4em;animation:ring 1.2s infinite;line-height:1}@keyframes ring{0%,60%,100%{rotate:0deg}10%,30%{rotate:-14deg}20%,40%{rotate:14deg}}
+#res{min-height:5.5em}
+/* s3 letter */
+.paper{background:#fffc;border-left:3px solid var(--pk2);padding:1em 1.1em;text-align:left;font-size:.85em;line-height:1.6;max-width:24em;display:grid;gap:.8em;box-shadow:0 6px 18px #2f446822}.hd{font:600 1.25em Caveat,cursive}
+.affs{display:grid;gap:.55em;width:100%;max-width:20em}.aff{text-align:left;padding:.7em .9em;border:1.5px dashed var(--ink);border-radius:.5em;background:#fff8;font-size:.85em;transition:.3s}.aff:hover{background:#fff}.aff.on{background:#fbcfdc;border-style:solid;font-weight:500}.aff.on::after{content:" ♥"}
+/* s4 envelope */
+.env2{position:relative;width:72%;aspect-ratio:1.4;cursor:pointer;margin:2.6em 0 1.2em}
+.env2 .bb{position:absolute;inset:0;background:#fff0f4;border-radius:.3em;box-shadow:0 14px 30px #2f446855}
+.env2 .c{position:absolute;left:8%;right:8%;top:10%;bottom:10%;background:#fff;display:grid;place-items:center;padding:.6em;font-size:.8em;transition:.9s .4s;z-index:1}
+.env2 .f{position:absolute;left:0;right:0;top:0;height:55%;background:#ffdfe8;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:.6s;z-index:3}
+.env2 .k{position:absolute;inset:0;background:#fde9ef;clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);z-index:2;border-radius:.3em}
+.seal{position:absolute;left:50%;top:55%;width:2.8em;height:2.8em;margin:-1.4em;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f09db8,#bd4b70);box-shadow:0 3px 8px #0004;display:grid;place-items:center;font:1.5em 'Pinyon Script';color:#fff;z-index:4;transition:.3s}
+.env2.open .f{rotate:x 180deg;z-index:0}.env2.open .c{translate:0 -45%}.env2.open .seal{opacity:0}
+.pulse{animation:pl 1.6s infinite}@keyframes pl{50%{scale:1.04}}
+/* s5 */
+.q{font-size:1.55em;font-weight:300;line-height:1.2;max-width:15em}.ans{display:grid;gap:.7em;width:100%;max-width:19em}
+#win{display:none;flex-direction:column;align-items:center;gap:.8em;z-index:3}.done #win{display:flex}.done .ask,.done .bk{display:none}
+.keep{background:#fff;padding:1em 1.4em;border-radius:.4em;rotate:-2deg;box-shadow:0 12px 28px #2f446855;border:3px double var(--pk2);width:16em}.keep small{display:block;font-size:.55em;letter-spacing:.2em}.keep .sc{font-size:1.9em;color:var(--rose)}
+#cv,#sn{position:fixed;inset:0;pointer-events:none;z-index:50}#sn{z-index:40}
+#lb{position:fixed;inset:0;z-index:60;background:#1b2b47ee;display:none;place-items:center;padding:20px}#lb.on{display:grid}#lb img{max-width:100%;max-height:90svh;border:8px solid #fff}
+#toast{position:fixed;top:12px;left:50%;translate:-50% -80px;background:#fff;padding:.6em 1.2em;border-radius:99px;z-index:70;transition:.4s;font:600 1.2rem Caveat;box-shadow:0 6px 18px #0003}#toast.on{translate:-50% 0}
+.sk{position:absolute;font-size:2.2em;cursor:grab;touch-action:none;user-select:none;z-index:2;animation:bob 4s ease-in-out infinite;filter:drop-shadow(0 4px 6px #2f446844)}@keyframes bob{50%{translate:0 -.25em}}
+.sp{position:fixed;pointer-events:none;z-index:98;color:#c9577a;animation:spk .8s forwards}@keyframes spk{to{translate:0 24px;scale:0;opacity:0}}
+.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:.6em;width:100%;max-width:min(22em,56cqh)}
+.mc{aspect-ratio:3/4;perspective:600px;position:relative}.mc .in{position:absolute;inset:0;transition:transform .5s;transform-style:preserve-3d}
+.mc.f .in,.mc.m .in{transform:rotateY(180deg)}.mc .fr,.mc .bk2{position:absolute;inset:0;backface-visibility:hidden;border-radius:.4em;display:grid;place-items:center;overflow:hidden;box-shadow:0 4px 12px #2f446833}
+.mc .bk2{background:linear-gradient(135deg,#f8d7e1,#fff);border:2px solid #fff;font-size:1.5em;color:#8db3dd}.mc .fr{transform:rotateY(180deg);background:#fff;border:3px solid #fff;font-size:1.8em}
+.mc .fr img{width:100%;height:100%;object-fit:cover}.mc.m .fr{box-shadow:0 0 0 3px var(--pk2)}
+</style></head><body>
+<canvas id="sn"></canvas><canvas id="cv"></canvas><div id="lb"><img alt=""></div><div id="toast"></div>
+
+<section class="slide p" id="s0"><span class="tag">1/6</span><span class="tr">confidential</span><i class="rings"></i>
+ <div class="hdr"><div class="nm sc">La Solasta</div><p style="margin-top:.6em;font-size:.8em">Subject of today's very serious announcement.</p></div>
+ <div class="pol top" data-z="img/g.jpg"><img src="img/g.jpg" alt="La Solasta"><small>exhibit: her</small></div>
+ <div class="torn"><b>🔒 THE MISSION</b><p>Make La Solasta smile before she figures out what this is really about.</p><button class="btn go">Start the mission →</button></div></section>
+
+<section class="slide b" id="s1"><span class="tag">2/6</span><span class="tr">game time</span><button class="bk back">←</button>
+ <h2>Find the pairs</h2><span class="sc">(a very competitive game)</span>
+ <div class="mem" id="mem"></div><p id="res" style="min-height:3.4em;font-size:.9em">Tap two cards. Find all 6 pairs.</p><button class="btn go" hidden>Continue →</button></section>
+
+<section class="slide p" id="s2"><span class="tag">3/6</span><span class="tr">evidence</span><button class="bk back">←</button>
+ <h2>Things I've noticed</h2><span class="sc">(a very serious file)</span>
+ <div class="row"><div class="col"><div class="stk" style="rotate:-2deg">That smile in the snow. <span class="hl">Weather: cold. Cuteness: warm.</span></div><div class="stk" style="rotate:2deg">A mirror photo that looks like a magazine shoot. <span class="hl">Effortless.</span></div><div class="stk" style="rotate:-1deg">You make a regular day <span class="hl">feel a little upgraded.</span> Annoying, honestly.</div></div>
+ <div class="stack"><div class="pol" data-z="img/s.jpg" style="rotate:4deg"><img src="img/s.jpg" alt="La Solasta"></div><div class="pol" data-z="img/m.jpg" style="rotate:-4deg"><img src="img/m.jpg" alt="La Solasta"></div></div></div>
+ <button class="btn go">Next →</button></section>
+
+<section class="slide b" id="sL"><span class="tag">4/6</span><span class="tr">a little letter</span><i class="rings"></i><button class="bk back">←</button>
+ <h2>A little letter</h2><span class="sc">(it gets long, sorry. scroll ↓)</span>
+ <div class="paper"><p><b class="hd">Dear La Solasta,</b></p>
+ <p>I'll be honest: I rewrote this a few times, deleted the dramatic parts, and kept the true ones. So this is the unpolished version.</p>
+ <p>You are easy to enjoy. Not in a loud way. You just make time feel a little softer. A regular Tuesday with you in it has better lighting, and I don't think that's a coincidence.</p>
+ <p>I like your little habits. The way your expressions say things your words haven't caught up to yet. The way you can look completely unbothered and ridiculously cute at the same time, which feels unfair to everyone else.</p>
+ <p>I'm not asking for perfect. I'm not perfect either, my jokes are proof. I'm asking for the good kind of ordinary: random snacks, long chats, questionable movie picks, and photos you'll pretend to hate while secretly approving.</p>
+ <p>So before the next page, here are a few reminders. Read them slowly. Tap each one to keep it. They're all true.</p></div>
+ <div class="affs"><button class="aff">You are easy to like and hard to forget.</button><button class="aff">You don't need to try this hard to be this charming.</button><button class="aff">Take your time. I'm not going anywhere.</button><button class="aff">Your laugh is a perfectly valid reason to cancel plans.</button><button class="aff">You are, in fact, that cute. We checked.</button><button class="aff">Someone is smiling at their phone right now because of you.</button></div>
+ <b class="hd" id="cnt">0/6 collected</b><p class="hd" style="font-size:1.3em">Yours, a nervous but optimistic person</p>
+ <button class="btn go">Continue →</button></section>
+
+<section class="slide p" id="s4"><span class="tag">5/6</span><span class="tr">deep breath</span><button class="bk back">←</button>
+ <h2>Okay, enough stalling.</h2><span class="sc">(tap the envelope)</span>
+ <div class="env2 pulse" id="e2"><div class="bb"></div><div class="c">There's actually something I've been wanting to ask you.</div><div class="k"></div><div class="f"></div><div class="seal">L</div></div>
+ <button class="btn go" id="ask" hidden>Ask me →</button></section>
+
+<section class="slide b" id="s5"><span class="tag">6/6</span><span class="tr">one last thing</span><button class="bk back">←</button><i class="rings"></i>
+ <div class="ask"><span class="sc">One last thing, La Solasta...</span>
+ <div class="q">Okay, so here's my pitch: I'm already your biggest fan, so how would you feel about <span class="hl">making it official</span> and being my girlfriend?</div>
+ <p style="font-size:.85em">No grand promises of perfection. Just good company, terrible jokes, way too many photos of you, and seeing where this goes.</p>
+ <div class="ans"><button class="btn yes">Obviously, Yes!</button><button class="btn yes">Fine, Let's Make It Official!</button></div></div>
+ <div id="win"><h1 style="font-size:3em">IT'S A YES! ♡</h1><span class="sc">Well, look at us. A new little chapter begins.</span>
+ <p style="font-size:.85em">Here's to more laughter, more photographs, spontaneous adventures, silly conversations, and all the little moments we'll get to call ours.</p>
+ <div class="keep"><small>OFFICIALLY US</small><span class="sc">La Solasta ♡</span><small>THE BEGINNING OF SOMETHING BEAUTIFUL</small></div>
+ <button class="btn" id="save">Keep This Little Memory</button><button class="btn" id="again" style="font-size:.8em;padding:.6em 1.2em">Replay Our Little Story</button></div></section>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],S=$$('.slide');let n=0;
+function show(i){S[n].classList.remove('on');n=i;S[n].classList.add('on');S[n].scrollTop=0}
+$$('.go').forEach(b=>b.onclick=()=>show(n+1));$$('.back').forEach(b=>b.onclick=()=>show(n-1));
+addEventListener('keydown',e=>{if(e.key==='ArrowRight'&&!S[n].querySelector('.go[hidden]')&&n<4)show(n+1);if(e.key==='ArrowLeft'&&n>0)show(n-1)});
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('on'),2600)}
+$$('[data-z]').forEach(p=>p.onclick=()=>{$('#lb img').src=p.dataset.z;$('#lb').classList.add('on')});$('#lb').onclick=()=>$('#lb').classList.remove('on');
+/* memory game */
+const MI=['img/g.jpg','img/s.jpg','img/m.jpg'],ME=['💌','❄️','🎀'];
+let deck=[...MI.map(k=>({k,i:1})),...ME.map(k=>({k,i:0}))];deck=[...deck,...deck].sort(()=>Math.random()-.5);
+$('#mem').innerHTML=deck.map((c,i)=>`<button class="mc" data-i="${i}"><div class="in"><div class="bk2">❄</div><div class="fr">${c.i?`<img src="${c.k}" alt="">`:c.k}</div></div></button>`).join('');
+let pk=[],lk=0,mv=0,dn=0;
+$$('.mc').forEach(b=>b.onclick=()=>{if(lk||b.classList.contains('f')||b.classList.contains('m'))return;b.classList.add('f');pk.push(b);if(pk.length<2)return;mv++;const[x,y]=pk;pk=[];
+ if(deck[x.dataset.i].k===deck[y.dataset.i].k){setTimeout(()=>{x.classList.replace('f','m');y.classList.replace('f','m');const r=x.getBoundingClientRect();add(r.left,r.top,10,5,['♥','❄']);
+  if(++dn==6){$('#res').innerHTML=`All matched in ${mv} moves. <span class="hl">Funny, we match pretty well too.</span>`;$('#s1 .go').hidden=false;add(innerWidth/2,innerHeight*.5,50,12,['❄','♥','✦'])}},350)}
+ else{lk=1;setTimeout(()=>{x.classList.remove('f');y.classList.remove('f');lk=0},850)}});
+/* letter affirmations */
+let ac=0;$$('.aff').forEach(a=>a.onclick=()=>{if(a.classList.contains('on'))return;a.classList.add('on');ac++;$('#cnt').textContent=ac+'/6 collected';add(innerWidth/2,innerHeight/2,14,8,['♥','❄']);if(ac==6){toast('All collected. You passed ♡');add(innerWidth/2,innerHeight*.4,60,14,['❄','♥','✧'])}});
+/* envelope */
+$('#e2').onclick=()=>{$('#e2').classList.add('open');$('#e2').classList.remove('pulse');add(innerWidth/2,innerHeight/2,30,7,['❄','✦']);setTimeout(()=>$('#ask').hidden=false,900)};
+/* confetti */
+const cv=$('#cv'),cx=cv.getContext('2d');let P=[],run=0;const rs=()=>{cv.width=innerWidth;cv.height=innerHeight};rs();addEventListener('resize',rs);
+function add(x,y,k,v,ch){for(let i=0;i<k;i++){const a=Math.random()*6.28,s=Math.random()*v+2;P.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-v/3,r:0,c:ch[Math.random()*ch.length|0],col:['#ec9db6','#8db3dd','#fff','#c9577a','#bcd6f0'][Math.random()*5|0],l:100+Math.random()*50,s:10+Math.random()*14})}if(!run){run=1;lp()}}
+function lp(){cx.clearRect(0,0,cv.width,cv.height);P=P.filter(p=>p.l>0);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.18;p.vx*=.99;p.l--;p.r+=.1;cx.globalAlpha=Math.min(1,p.l/30);cx.fillStyle=p.col;cx.font=p.s+'px serif';cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillText(p.c,0,0);cx.restore()});P.length?requestAnimationFrame(lp):(run=0,cx.clearRect(0,0,cv.width,cv.height))}
+/* yes: celebrate + notify */
+let sent=0;$$('.yes').forEach(b=>b.onclick=()=>{$('#s5').classList.add('done');$('#s5').scrollTop=0;[0,300,700].forEach(t=>setTimeout(()=>add(innerWidth/2,innerHeight*.45,70,16,['❄','♥','✦','✧','♥']),t));
+ if(!sent){sent=1;fetch('/api/yes',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({choice:b.textContent})}).catch(()=>{})}});
+$('#again').onclick=()=>location.reload();
+/* keepsake */
+$('#save').onclick=async()=>{const W=1080,H=1500,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+ try{const L=s=>new Promise((r,j)=>{const i=new Image();i.onload=()=>r(i);i.onerror=j;i.src=s}),[a,b,d]=await Promise.all(['img/g.jpg','img/s.jpg','img/m.jpg'].map(L));
+ const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#bcd6f0');g.addColorStop(1,'#f8d7e1');x.fillStyle=g;x.fillRect(0,0,W,H);
+ x.fillStyle='#2f4468';x.textAlign='center';x.font='30px sans-serif';x.fillText('O F F I C I A L L Y   U S',W/2,110);
+ x.font='130px "Pinyon Script",cursive';x.fillStyle='#c9577a';x.fillText('La Solasta ♡',W/2,250);
+ const fr=(im,px,py,w,r)=>{const h=w*im.height/im.width;x.save();x.translate(px+w/2,py+h/2);x.rotate(r);x.fillStyle='#fff';x.shadowColor='#2f446899';x.shadowBlur=30;x.fillRect(-w/2-14,-h/2-14,w+28,h+28);x.shadowBlur=0;x.drawImage(im,-w/2,-h/2,w,h);x.restore()};
+ fr(a,90,340,420,-.05);fr(b,570,380,400,.05);fr(d,330,900,330,-.02);
+ x.fillStyle='#2f4468';x.font='32px sans-serif';x.fillText('THE BEGINNING OF SOMETHING BEAUTIFUL',W/2,1400);x.font='42px "Pinyon Script",cursive';x.fillText('A new little chapter begins.',W/2,1450);
+ const l=document.createElement('a');l.download='la-solasta-officially-us.png';l.href=c.toDataURL('image/png');l.click();toast('Saved ♡')}catch(e){toast('Try this on the deployed site.')}};
+/* stickers, tap sparkles, trail */
+const TS=['Psst. You found a secret sticker.','Drag me somewhere cuter.','Plot twist: this one is for you.','Good taste, tapping the shiny things.','Made with a slightly nervous heart.','You look lovely tonight.'];
+const SK=[[['☃️',48,40,-8]],[['❄️',8,16,-10],['🎀',84,84,14]],[['💌',84,12,10],['❄️',8,86,0]],[['🧸',86,10,12],['❄️',5,12,-8]],[['☃️',8,12,-6],['💌',84,82,-8]],[['❄️',84,10,10],['🎀',6,88,-10]]];
+S.forEach((s,i)=>(SK[i]||[]).forEach(([e,x,y,r])=>{const k=document.createElement('span');k.className='sk';k.textContent=e;k.style.cssText=`left:${x}%;top:${y}%;rotate:${r}deg`;s.appendChild(k);let sx,sy,ox,oy,mv=0;
+ k.onpointerdown=v=>{k.setPointerCapture(v.pointerId);sx=v.clientX;sy=v.clientY;ox=k.offsetLeft;oy=k.offsetTop;mv=0};
+ k.onpointermove=v=>{if(!k.hasPointerCapture(v.pointerId))return;const dx=v.clientX-sx,dy=v.clientY-sy;if(Math.abs(dx)+Math.abs(dy)>5)mv=1;k.style.left=ox+dx+'px';k.style.top=oy+dy+'px'};
+ k.onpointerup=v=>{if(!mv){toast(TS[Math.random()*TS.length|0]);add(v.clientX,v.clientY,16,6,['❄','♥'])}}}));
+let lt=0;addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||Date.now()-lt<70)return;lt=Date.now();const s=document.createElement('span');s.className='sp';s.textContent=Math.random()>.5?'❄':'♥';s.style.cssText=`left:${e.clientX}px;top:${e.clientY}px;font-size:${8+Math.random()*10}px`;document.body.appendChild(s);setTimeout(()=>s.remove(),800)});
+addEventListener('pointerdown',e=>{if(!e.target.closest('button,.sk'))add(e.clientX,e.clientY,8,4,['❄','♥','·'])});
+/* snow */
+const sn=$('#sn'),sx=sn.getContext('2d');let F=[];const rz=()=>{sn.width=innerWidth;sn.height=innerHeight};rz();addEventListener('resize',rz);
+for(let i=0;i<70;i++)F.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:1.5+Math.random()*3,v:.4+Math.random(),d:Math.random()*6});
+(function sf(){sx.clearRect(0,0,sn.width,sn.height);sx.fillStyle='#fff';sx.shadowColor='#6f98cc';sx.shadowBlur=5;F.forEach(f=>{f.y+=f.v;f.d+=.02;f.x+=Math.sin(f.d)*.5;if(f.y>sn.height+5){f.y=-5;f.x=Math.random()*sn.width}sx.beginPath();sx.arc(f.x,f.y,f.r,0,6.28);sx.fill()});requestAnimationFrame(sf)})();
+show(0);
+</script></body></html>
