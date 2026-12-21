@@ -9,7 +9,7 @@
 html,body{height:100%;overflow:hidden}
 body{font-family:'Jost',sans-serif;background:radial-gradient(circle at 30% 20%,#e9f2fb,#9fbddf 85%);color:var(--ink)}
 button{font:inherit;cursor:pointer;border:0;color:inherit;background:none}
-.slide{position:absolute;left:50%;top:50%;width:100vw;height:100svh;translate:-50% -50%;container-type:size;font-size:clamp(14px,4.4cqw,24px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.9em;padding:3.4em 1.6em 3em;text-align:center;overflow-x:hidden;overflow-y:auto;scrollbar-width:none;overscroll-behavior:contain;opacity:0;visibility:hidden;scale:.97;transition:.5s,visibility 0s .5s}
+.slide{position:absolute;left:50%;top:50%;width:100vw;height:100svh;translate:-50% -50%;container-type:size;font-size:clamp(14px,4.4cqw,24px);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:.9em;padding:3.4em 1.6em 3em;text-align:center;overflow-x:hidden;overflow-y:auto;scrollbar-width:none;overscroll-behavior:contain;opacity:0;visibility:hidden;scale:.97;transition:.5s,visibility 0s .5s}
 .slide::-webkit-scrollbar{display:none}.slide::before,.slide::after{content:"";flex:1 0 0}.slide>*{flex-shrink:0}.ask{display:contents}
 .slide.on{opacity:1;visibility:visible;scale:1;transition-delay:0s}
 @media(min-width:700px){.slide{height:min(94svh,900px);width:calc(min(94svh,900px)*.8);box-shadow:0 30px 80px #2f446855}}
@@ -47,7 +47,7 @@ p{line-height:1.45;max-width:24em}
 .paper{background:#fffc;border-left:3px solid var(--pk2);padding:1em 1.1em;text-align:left;font-size:.85em;line-height:1.6;max-width:24em;display:grid;gap:.8em;box-shadow:0 6px 18px #2f446822}.hd{font:600 1.25em Caveat,cursive}
 .affs{display:grid;gap:.55em;width:100%;max-width:20em}.aff{text-align:left;padding:.7em .9em;border:1.5px dashed var(--ink);border-radius:.5em;background:#fff8;font-size:.85em;transition:.3s}.aff:hover{background:#fff}.aff.on{background:#fbcfdc;border-style:solid;font-weight:500}.aff.on::after{content:" ♥"}
 /* s4 envelope */
-.env2{position:relative;width:72%;aspect-ratio:1.4;cursor:pointer;margin:2.6em 0 1.2em}
+.env2{position:relative;width:72%;aspect-ratio:1.4;cursor:pointer;margin:4.4em 0 1.2em}
 .env2 .bb{position:absolute;inset:0;background:#fff0f4;border-radius:.3em;box-shadow:0 14px 30px #2f446855}
 .env2 .c{position:absolute;left:8%;right:8%;top:10%;bottom:10%;background:#fff;display:grid;place-items:center;padding:.6em;font-size:.8em;transition:.9s .4s;z-index:1}
 .env2 .f{position:absolute;left:0;right:0;top:0;height:55%;background:#ffdfe8;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:.6s;z-index:3}
@@ -75,7 +75,7 @@ p{line-height:1.45;max-width:24em}
 
 <section class="slide p" id="s0"><span class="tag">1/6</span><span class="tr">confidential</span><i class="rings"></i>
  <div class="hdr"><div class="nm sc">Kalingga Damian</div><p style="margin-top:.6em;font-size:.8em">Subject of today's very serious announcement.</p></div>
- <div class="pol top" data-z="img/g.jpg"><img src="img/g.jpg" alt="Kalingga"><small>exhibit: you-know-who</small></div>
+ <div class="pol top" data-z="img/g.jpg"><img src="img/g.jpg" alt="Kalingga"><small>exhibit: him</small></div>
  <div class="torn"><b>🔒 THE MISSION</b><p>Make Kalingga smile before he figures out what this is really about.</p><button class="btn go">Start the mission →</button></div></section>
 
 <section class="slide b" id="s1"><span class="tag">2/6</span><span class="tr">game time</span><button class="bk back">←</button>
