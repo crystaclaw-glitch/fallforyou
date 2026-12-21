@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>For La Solasta</title><meta name="theme-color" content="#bcd6f0">
+<title>For Kalingga</title><meta name="theme-color" content="#bcd6f0">
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Pinyon+Script&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
 :root{--bl:#bcd6f0;--bl2:#8db3dd;--pk:#f8d7e1;--pk2:#ec9db6;--cr:#fff8fa;--ink:#2f4468;--rose:#c9577a}
@@ -57,7 +57,8 @@ p{line-height:1.45;max-width:24em}
 .pulse{animation:pl 1.6s infinite}@keyframes pl{50%{scale:1.04}}
 /* s5 */
 .q{font-size:1.55em;font-weight:300;line-height:1.2;max-width:15em}.ans{display:grid;gap:.7em;width:100%;max-width:19em}
-#win{display:none;flex-direction:column;align-items:center;gap:.8em;z-index:3}.done #win{display:flex}.done .ask,.done .bk{display:none}
+#win{display:none;flex-direction:column;align-items:center;gap:.8em;z-index:3}.done #win{display:flex}.done .ask,.done .bk,.said-no .ask,.said-no .bk{display:none}
+#nope{display:none;flex-direction:column;align-items:center;gap:.8em;z-index:3}.said-no #nope{display:flex}
 .keep{background:#fff;padding:1em 1.4em;border-radius:.4em;rotate:-2deg;box-shadow:0 12px 28px #2f446855;border:3px double var(--pk2);width:16em}.keep small{display:block;font-size:.55em;letter-spacing:.2em}.keep .sc{font-size:1.9em;color:var(--rose)}
 #cv,#sn{position:fixed;inset:0;pointer-events:none;z-index:50}#sn{z-index:40}
 #lb{position:fixed;inset:0;z-index:60;background:#1b2b47ee;display:none;place-items:center;padding:20px}#lb.on{display:grid}#lb img{max-width:100%;max-height:90svh;border:8px solid #fff}
@@ -68,14 +69,14 @@ p{line-height:1.45;max-width:24em}
 .mc{aspect-ratio:3/4;perspective:600px;position:relative}.mc .in{position:absolute;inset:0;transition:transform .5s;transform-style:preserve-3d}
 .mc.f .in,.mc.m .in{transform:rotateY(180deg)}.mc .fr,.mc .bk2{position:absolute;inset:0;backface-visibility:hidden;border-radius:.4em;display:grid;place-items:center;overflow:hidden;box-shadow:0 4px 12px #2f446833}
 .mc .bk2{background:linear-gradient(135deg,#f8d7e1,#fff);border:2px solid #fff;font-size:1.5em;color:#8db3dd}.mc .fr{transform:rotateY(180deg);background:#fff;border:3px solid #fff;font-size:1.8em}
-.mc .fr img{width:100%;height:100%;object-fit:cover}.mc.m .fr{box-shadow:0 0 0 3px var(--pk2)}
+.mc .fr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.mc.m .fr{box-shadow:0 0 0 3px var(--pk2)}
 </style></head><body>
 <canvas id="sn"></canvas><canvas id="cv"></canvas><div id="lb"><img alt=""></div><div id="toast"></div>
 
 <section class="slide p" id="s0"><span class="tag">1/6</span><span class="tr">confidential</span><i class="rings"></i>
- <div class="hdr"><div class="nm sc">La Solasta</div><p style="margin-top:.6em;font-size:.8em">Subject of today's very serious announcement.</p></div>
- <div class="pol top" data-z="img/g.jpg"><img src="img/g.jpg" alt="La Solasta"><small>exhibit: her</small></div>
- <div class="torn"><b>🔒 THE MISSION</b><p>Make La Solasta smile before she figures out what this is really about.</p><button class="btn go">Start the mission →</button></div></section>
+ <div class="hdr"><div class="nm sc">Kalingga Damian</div><p style="margin-top:.6em;font-size:.8em">Subject of today's very serious announcement.</p></div>
+ <div class="pol top" data-z="img/g.jpg"><img src="img/g.jpg" alt="Kalingga"><small>exhibit: you-know-who</small></div>
+ <div class="torn"><b>🔒 THE MISSION</b><p>Make Kalingga smile before he figures out what this is really about.</p><button class="btn go">Start the mission →</button></div></section>
 
 <section class="slide b" id="s1"><span class="tag">2/6</span><span class="tr">game time</span><button class="bk back">←</button>
  <h2>Find the pairs</h2><span class="sc">(a very competitive game)</span>
@@ -84,34 +85,33 @@ p{line-height:1.45;max-width:24em}
 <section class="slide p" id="s2"><span class="tag">3/6</span><span class="tr">evidence</span><button class="bk back">←</button>
  <h2>Things I've noticed</h2><span class="sc">(a very serious file)</span>
  <div class="row"><div class="col"><div class="stk" style="rotate:-2deg">That smile in the snow. <span class="hl">Weather: cold. Cuteness: warm.</span></div><div class="stk" style="rotate:2deg">A mirror photo that looks like a magazine shoot. <span class="hl">Effortless.</span></div><div class="stk" style="rotate:-1deg">You make a regular day <span class="hl">feel a little upgraded.</span> Annoying, honestly.</div></div>
- <div class="stack"><div class="pol" data-z="img/s.jpg" style="rotate:4deg"><img src="img/s.jpg" alt="La Solasta"></div><div class="pol" data-z="img/m.jpg" style="rotate:-4deg"><img src="img/m.jpg" alt="La Solasta"></div></div></div>
+ <div class="stack"><div class="pol" data-z="img/s.jpg" style="rotate:4deg"><img src="img/s.jpg" alt="Kalingga"></div><div class="pol" data-z="img/m.jpg" style="rotate:-4deg"><img src="img/m.jpg" alt="Kalingga"></div></div></div>
  <button class="btn go">Next →</button></section>
 
 <section class="slide b" id="sL"><span class="tag">4/6</span><span class="tr">a little letter</span><i class="rings"></i><button class="bk back">←</button>
  <h2>A little letter</h2><span class="sc">(it gets long, sorry. scroll ↓)</span>
- <div class="paper"><p><b class="hd">Dear La Solasta,</b></p>
- <p>I'll be honest: I rewrote this a few times, deleted the dramatic parts, and kept the true ones. So this is the unpolished version.</p>
- <p>You are easy to enjoy. Not in a loud way. You just make time feel a little softer. A regular Tuesday with you in it has better lighting, and I don't think that's a coincidence.</p>
- <p>I like your little habits. The way your expressions say things your words haven't caught up to yet. The way you can look completely unbothered and ridiculously cute at the same time, which feels unfair to everyone else.</p>
- <p>I'm not asking for perfect. I'm not perfect either, my jokes are proof. I'm asking for the good kind of ordinary: random snacks, long chats, questionable movie picks, and photos you'll pretend to hate while secretly approving.</p>
- <p>So before the next page, here are a few reminders. Read them slowly. Tap each one to keep it. They're all true.</p></div>
+ <div class="paper"><p><b class="hd">Dear Kalingga,</b></p>
+ <p>I'll be honest, I started writing this thinking I’d make it sound poetic. Instead, I erased the cheesy lines and just left the parts that actually sound like me—and honestly, like us. Being around you feels like a deep breath after a long day. You don't even have to try hard to make things better; your presence just naturally takes the edge off. Even the most boring weekdays somehow feel a little lighter when you’re part of them.</p>
+ <p>I’m weirdly fond of all the small things about you. The way you laugh before you even finish a joke, the little pauses when you’re thinking, and how you somehow always manage to look effortlessly charming without even realizing it. It’s a little distracting, if I’m being honest.</p>
+ <p>I don't need us to be a movie-perfect kind of story. I just want the quiet, everyday kind of magic with you: late-night cravings, half-asleep conversations, inside jokes nobody else gets, and all the little moments in between. So just in case you forget—read this slowly. You’re genuinely appreciated, more than you probably know.</p></div>
  <div class="affs"><button class="aff">You are easy to like and hard to forget.</button><button class="aff">You don't need to try this hard to be this charming.</button><button class="aff">Take your time. I'm not going anywhere.</button><button class="aff">Your laugh is a perfectly valid reason to cancel plans.</button><button class="aff">You are, in fact, that cute. We checked.</button><button class="aff">Someone is smiling at their phone right now because of you.</button></div>
  <b class="hd" id="cnt">0/6 collected</b><p class="hd" style="font-size:1.3em">Yours, a nervous but optimistic person</p>
  <button class="btn go">Continue →</button></section>
 
 <section class="slide p" id="s4"><span class="tag">5/6</span><span class="tr">deep breath</span><button class="bk back">←</button>
  <h2>Okay, enough stalling.</h2><span class="sc">(tap the envelope)</span>
- <div class="env2 pulse" id="e2"><div class="bb"></div><div class="c">There's actually something I've been wanting to ask you.</div><div class="k"></div><div class="f"></div><div class="seal">L</div></div>
+ <div class="env2 pulse" id="e2"><div class="bb"></div><div class="c">There's actually something I've been wanting to ask you.</div><div class="k"></div><div class="f"></div><div class="seal">K</div></div>
  <button class="btn go" id="ask" hidden>Ask me →</button></section>
 
 <section class="slide b" id="s5"><span class="tag">6/6</span><span class="tr">one last thing</span><button class="bk back">←</button><i class="rings"></i>
- <div class="ask"><span class="sc">One last thing, La Solasta...</span>
- <div class="q">Okay, so here's my pitch: I'm already your biggest fan, so how would you feel about <span class="hl">making it official</span> and being my girlfriend?</div>
+ <div class="ask"><span class="sc">One last thing, Kalingga...</span>
+ <div class="q">Will you give me the honor of <span class="hl">being your boyfriend</span> and share every moment of my days with you?</div>
  <p style="font-size:.85em">No grand promises of perfection. Just good company, terrible jokes, way too many photos of you, and seeing where this goes.</p>
- <div class="ans"><button class="btn yes">Obviously, Yes!</button><button class="btn yes">Fine, Let's Make It Official!</button></div></div>
+ <div class="ans"><button class="btn yes">Obviously, Yes!</button><button class="btn nay">No, Not This Time</button></div></div>
+ <div id="nope"><h2>That's okay.</h2><p>Thank you for being honest with me. No pressure, and no hard feelings. I'm still glad you read this far.</p></div>
  <div id="win"><h1 style="font-size:3em">IT'S A YES! ♡</h1><span class="sc">Well, look at us. A new little chapter begins.</span>
  <p style="font-size:.85em">Here's to more laughter, more photographs, spontaneous adventures, silly conversations, and all the little moments we'll get to call ours.</p>
- <div class="keep"><small>OFFICIALLY US</small><span class="sc">La Solasta ♡</span><small>THE BEGINNING OF SOMETHING BEAUTIFUL</small></div>
+ <div class="keep"><small>OFFICIALLY US</small><span class="sc">Kalingga ♡</span><small>THE BEGINNING OF SOMETHING BEAUTIFUL</small></div>
  <button class="btn" id="save">Keep This Little Memory</button><button class="btn" id="again" style="font-size:.8em;padding:.6em 1.2em">Replay Our Little Story</button></div></section>
 
 <script>
@@ -121,13 +121,13 @@ $$('.go').forEach(b=>b.onclick=()=>show(n+1));$$('.back').forEach(b=>b.onclick=(
 addEventListener('keydown',e=>{if(e.key==='ArrowRight'&&!S[n].querySelector('.go[hidden]')&&n<4)show(n+1);if(e.key==='ArrowLeft'&&n>0)show(n-1)});
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('on'),2600)}
 $$('[data-z]').forEach(p=>p.onclick=()=>{$('#lb img').src=p.dataset.z;$('#lb').classList.add('on')});$('#lb').onclick=()=>$('#lb').classList.remove('on');
-/* memory game */
-const MI=['img/g.jpg','img/s.jpg','img/m.jpg'],ME=['💌','❄️','🎀'];
-let deck=[...MI.map(k=>({k,i:1})),...ME.map(k=>({k,i:0}))];deck=[...deck,...deck].sort(()=>Math.random()-.5);
-$('#mem').innerHTML=deck.map((c,i)=>`<button class="mc" data-i="${i}"><div class="in"><div class="bk2">❄</div><div class="fr">${c.i?`<img src="${c.k}" alt="">`:c.k}</div></div></button>`).join('');
+/* memory game: 6 foto */
+const MI=['img/1.jpg','img/2.jpg','img/3.jpg','img/4.jpg','img/5.jpg','img/6.jpg'];
+const deck=[...MI,...MI].sort(()=>Math.random()-.5);
+$('#mem').innerHTML=deck.map((k,i)=>`<button class="mc" data-i="${i}"><div class="in"><div class="bk2">❄</div><div class="fr"><img src="${k}" alt=""></div></div></button>`).join('');
 let pk=[],lk=0,mv=0,dn=0;
 $$('.mc').forEach(b=>b.onclick=()=>{if(lk||b.classList.contains('f')||b.classList.contains('m'))return;b.classList.add('f');pk.push(b);if(pk.length<2)return;mv++;const[x,y]=pk;pk=[];
- if(deck[x.dataset.i].k===deck[y.dataset.i].k){setTimeout(()=>{x.classList.replace('f','m');y.classList.replace('f','m');const r=x.getBoundingClientRect();add(r.left,r.top,10,5,['♥','❄']);
+ if(deck[x.dataset.i]===deck[y.dataset.i]){setTimeout(()=>{x.classList.replace('f','m');y.classList.replace('f','m');const r=x.getBoundingClientRect();add(r.left,r.top,10,5,['♥','❄']);
   if(++dn==6){$('#res').innerHTML=`All matched in ${mv} moves. <span class="hl">Funny, we match pretty well too.</span>`;$('#s1 .go').hidden=false;add(innerWidth/2,innerHeight*.5,50,12,['❄','♥','✦'])}},350)}
  else{lk=1;setTimeout(()=>{x.classList.remove('f');y.classList.remove('f');lk=0},850)}});
 /* letter affirmations */
@@ -141,17 +141,18 @@ function lp(){cx.clearRect(0,0,cv.width,cv.height);P=P.filter(p=>p.l>0);P.forEac
 /* yes: celebrate + notify */
 let sent=0;$$('.yes').forEach(b=>b.onclick=()=>{$('#s5').classList.add('done');$('#s5').scrollTop=0;[0,300,700].forEach(t=>setTimeout(()=>add(innerWidth/2,innerHeight*.45,70,16,['❄','♥','✦','✧','♥']),t));
  if(!sent){sent=1;fetch('/api/yes',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({choice:b.textContent})}).catch(()=>{})}});
+$('.nay').onclick=e=>{$('#s5').classList.add('said-no');$('#s5').scrollTop=0;if(!sent){sent=1;fetch('/api/yes',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({choice:e.currentTarget.textContent})}).catch(()=>{})}};
 $('#again').onclick=()=>location.reload();
 /* keepsake */
 $('#save').onclick=async()=>{const W=1080,H=1500,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
  try{const L=s=>new Promise((r,j)=>{const i=new Image();i.onload=()=>r(i);i.onerror=j;i.src=s}),[a,b,d]=await Promise.all(['img/g.jpg','img/s.jpg','img/m.jpg'].map(L));
  const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#bcd6f0');g.addColorStop(1,'#f8d7e1');x.fillStyle=g;x.fillRect(0,0,W,H);
  x.fillStyle='#2f4468';x.textAlign='center';x.font='30px sans-serif';x.fillText('O F F I C I A L L Y   U S',W/2,110);
- x.font='130px "Pinyon Script",cursive';x.fillStyle='#c9577a';x.fillText('La Solasta ♡',W/2,250);
+ x.font='130px "Pinyon Script",cursive';x.fillStyle='#c9577a';x.fillText('Kalingga ♡',W/2,250);
  const fr=(im,px,py,w,r)=>{const h=w*im.height/im.width;x.save();x.translate(px+w/2,py+h/2);x.rotate(r);x.fillStyle='#fff';x.shadowColor='#2f446899';x.shadowBlur=30;x.fillRect(-w/2-14,-h/2-14,w+28,h+28);x.shadowBlur=0;x.drawImage(im,-w/2,-h/2,w,h);x.restore()};
  fr(a,90,340,420,-.05);fr(b,570,380,400,.05);fr(d,330,900,330,-.02);
  x.fillStyle='#2f4468';x.font='32px sans-serif';x.fillText('THE BEGINNING OF SOMETHING BEAUTIFUL',W/2,1400);x.font='42px "Pinyon Script",cursive';x.fillText('A new little chapter begins.',W/2,1450);
- const l=document.createElement('a');l.download='la-solasta-officially-us.png';l.href=c.toDataURL('image/png');l.click();toast('Saved ♡')}catch(e){toast('Try this on the deployed site.')}};
+ const l=document.createElement('a');l.download='kalingga-officially-us.png';l.href=c.toDataURL('image/png');l.click();toast('Saved ♡')}catch(e){toast('Try this on the deployed site.')}};
 /* stickers, tap sparkles, trail */
 const TS=['Psst. You found a secret sticker.','Drag me somewhere cuter.','Plot twist: this one is for you.','Good taste, tapping the shiny things.','Made with a slightly nervous heart.','You look lovely tonight.'];
 const SK=[[['☃️',48,40,-8]],[['❄️',8,16,-10],['🎀',84,84,14]],[['💌',84,12,10],['❄️',8,86,0]],[['🧸',86,10,12],['❄️',5,12,-8]],[['☃️',8,12,-6],['💌',84,82,-8]],[['❄️',84,10,10],['🎀',6,88,-10]]];
