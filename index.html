@@ -9,7 +9,7 @@
 html,body{height:100%;overflow:hidden}
 body{font-family:'Jost',sans-serif;background:radial-gradient(circle at 30% 20%,#e9f2fb,#9fbddf 85%);color:var(--ink)}
 button{font:inherit;cursor:pointer;border:0;color:inherit;background:none}
-.slide{position:absolute;left:50%;top:50%;width:100vw;height:100svh;translate:-50% -50%;container-type:size;font-size:clamp(14px,4.4cqw,24px);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:.9em;padding:3.4em 1.6em 3em;text-align:center;overflow-x:hidden;overflow-y:auto;scrollbar-width:none;overscroll-behavior:contain;opacity:0;visibility:hidden;scale:.97;transition:.5s,visibility 0s .5s}
+.slide{position:absolute;left:50%;top:50%;width:100vw;height:100dvh;translate:-50% -50%;container-type:size;font-size:clamp(14px,4.4cqw,24px);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:.9em;padding:3.4em 1.6em 3em;text-align:center;overflow-x:hidden;overflow-y:auto;scrollbar-width:none;overscroll-behavior:contain;opacity:0;visibility:hidden;scale:.97;transition:.5s,visibility 0s .5s}
 .slide::-webkit-scrollbar{display:none}.slide::before,.slide::after{content:"";flex:1 0 0}.slide>*{flex-shrink:0}.ask{display:contents}
 .slide.on{opacity:1;visibility:visible;scale:1;transition-delay:0s}
 @media(min-width:700px){.slide{height:min(94svh,900px);width:calc(min(94svh,900px)*.8);box-shadow:0 30px 80px #2f446855}}
@@ -59,7 +59,7 @@ p{line-height:1.45;max-width:24em}
 .q{font-size:1.55em;font-weight:300;line-height:1.2;max-width:15em}.ans{display:grid;gap:.7em;width:100%;max-width:19em}
 #win{display:none;flex-direction:column;align-items:center;gap:.8em;z-index:3}.done #win{display:flex}.done .ask,.done .bk,.said-no .ask,.said-no .bk{display:none}
 #nope{display:none;flex-direction:column;align-items:center;gap:.8em;z-index:3}.said-no #nope{display:flex}
-.keep{background:#fff;padding:1em 1.4em;border-radius:.4em;rotate:-2deg;box-shadow:0 12px 28px #2f446855;border:3px double var(--pk2);width:16em}.keep small{display:block;font-size:.55em;letter-spacing:.2em}.keep .sc{font-size:1.9em;color:var(--rose)}
+.keep{background:#fff;padding:1em 1.4em;border-radius:.4em;rotate:-2deg;box-shadow:0 12px 28px #2f446855;border:3px double var(--pk2);width:16em}.keep small{display:block;font-size:.55em;letter-spacing:.2em}.keep .sc{display:block;font-size:1.55em;white-space:nowrap;color:var(--rose)}
 #cv,#sn{position:fixed;inset:0;pointer-events:none;z-index:50}#sn{z-index:40}
 #lb{position:fixed;inset:0;z-index:60;background:#1b2b47ee;display:none;place-items:center;padding:20px}#lb.on{display:grid}#lb img{max-width:100%;max-height:90svh;border:8px solid #fff}
 #toast{position:fixed;top:12px;left:50%;translate:-50% -80px;background:#fff;padding:.6em 1.2em;border-radius:99px;z-index:70;transition:.4s;font:600 1.2rem Caveat;box-shadow:0 6px 18px #0003}#toast.on{translate:-50% 0}
@@ -111,7 +111,7 @@ p{line-height:1.45;max-width:24em}
  <div id="nope"><h2>That's okay.</h2><p>Thank you for being honest with me. No pressure, and no hard feelings. I'm still glad you read this far.</p></div>
  <div id="win"><h1 style="font-size:3em">IT'S A YES! ♡</h1><span class="sc">Well, look at us. A new little chapter begins.</span>
  <p style="font-size:.85em">Here's to more laughter, more photographs, spontaneous adventures, silly conversations, and all the little moments we'll get to call ours.</p>
- <div class="keep"><small>OFFICIALLY US</small><span class="sc">Kalingga ♡</span><small>THE BEGINNING OF SOMETHING BEAUTIFUL</small></div>
+ <div class="keep"><small>OFFICIALLY US</small><span class="sc">Fahri ♡ Kalingga</span><small>THE BEGINNING OF SOMETHING BEAUTIFUL</small></div>
  <button class="btn" id="save">Keep This Little Memory</button><button class="btn" id="again" style="font-size:.8em;padding:.6em 1.2em">Replay Our Little Story</button></div></section>
 
 <script>
@@ -148,7 +148,7 @@ $('#save').onclick=async()=>{const W=1080,H=1500,c=document.createElement('canva
  try{const L=s=>new Promise((r,j)=>{const i=new Image();i.onload=()=>r(i);i.onerror=j;i.src=s}),[a,b,d]=await Promise.all(['img/g.jpg','img/s.jpg','img/m.jpg'].map(L));
  const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#bcd6f0');g.addColorStop(1,'#f8d7e1');x.fillStyle=g;x.fillRect(0,0,W,H);
  x.fillStyle='#2f4468';x.textAlign='center';x.font='30px sans-serif';x.fillText('O F F I C I A L L Y   U S',W/2,110);
- x.font='130px "Pinyon Script",cursive';x.fillStyle='#c9577a';x.fillText('Kalingga ♡',W/2,250);
+ x.font='130px "Pinyon Script",cursive';x.fillStyle='#c9577a';x.fillText('Fahri ♡ Kalingga',W/2,250);
  const fr=(im,px,py,w,r)=>{const h=w*im.height/im.width;x.save();x.translate(px+w/2,py+h/2);x.rotate(r);x.fillStyle='#fff';x.shadowColor='#2f446899';x.shadowBlur=30;x.fillRect(-w/2-14,-h/2-14,w+28,h+28);x.shadowBlur=0;x.drawImage(im,-w/2,-h/2,w,h);x.restore()};
  fr(a,90,340,420,-.05);fr(b,600,340,340,.05);fr(d,200,930,200,-.02);
  x.fillStyle='#2f4468';x.font='32px sans-serif';x.fillText('THE BEGINNING OF SOMETHING BEAUTIFUL',W/2,1400);x.font='42px "Pinyon Script",cursive';x.fillText('A new little chapter begins.',W/2,1450);
